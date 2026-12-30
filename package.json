@@ -1,0 +1,7 @@
+{
+  "name": "scrappy-x",
+  "private": true,
+  "scripts": {
+    "start": "node scrappy_x_server.js"
+  }
+}
